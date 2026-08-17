@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Go build output
+orchestrator/rewardlab
+orchestrator/rewardlab.exe
+
+# Training / experiment artifacts (stats.json contains machine-specific paths)
+results/
+
+# OS
+.DS_Store
+
+# Personal documents (kept locally, not published)
+docs/proposal.md

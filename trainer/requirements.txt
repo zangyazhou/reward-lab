@@ -1,0 +1,7 @@
+# Python dependencies for the RL training worker.
+gymnasium>=0.29
+stable-baselines3>=2.3
+numpy>=1.24
+
+# Optional: LunarLander-v3 requires box2d
+# gymnasium[box2d]
